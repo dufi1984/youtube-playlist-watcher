@@ -1,11 +1,11 @@
 {
-  "last_run": "2026-12-10 20:24:34 UTC",
+  "last_run": "2026-12-11 21:32:05 UTC",
   "results": [
     {
       "id": "PLEp1TbprxuxKOW9G-9GehwDkXEyYeOq2P",
       "title": "Chillout",
-      "has_changes": false,
-      "report": "Minden videó elérhető és változatlan."
+      "has_changes": true,
+      "report": "<b>Törölt videó</b>\nAzure Sunset Lounge | Tropical Deep House & Luxury Chill (1-Hour Mix)\nPozíció a listán: 23."
     },
     {
       "id": "PLEp1TbprxuxK5fOQ30gcabwid4nngT57-",
@@ -34,8 +34,8 @@
     {
       "id": "PLEp1TbprxuxIjwW1KnbD49sSU4vKpibbq",
       "title": "Music",
-      "has_changes": true,
-      "report": "<b>Törölt videó</b>\nTaylor Swift - Lionheart (2026 Official Music Video)\nPozíció a listán: 8."
+      "has_changes": false,
+      "report": "Minden videó elérhető és változatlan."
     },
     {
       "id": "FLTzXZxtf2LfnbL16cxiwDrw",
