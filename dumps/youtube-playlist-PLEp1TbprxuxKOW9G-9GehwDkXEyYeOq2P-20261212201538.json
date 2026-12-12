@@ -2079,23 +2079,13 @@
         }
     },
     {
-        "contentDetails": {
-            "caption": "false",
-            "contentRating": {},
-            "definition": "hd",
-            "dimension": "2d",
-            "duration": "PT3H5M5S",
-            "licensedContent": true,
-            "projection": "rectangular"
-        },
-        "etag": "k27V-F9y7tTSJy26LIp11R_yako",
-        "id": "Zim_UehBeeI",
-        "kind": "youtube#video",
-        "playlistItemId": "UExFcDFUYnByeHV4S09XOUctOUdlaHdEa1hFeVllT3EyUC4zOTVGMDIwNzkzODk2QTQ1",
+        "etag": "g1nwM8jpbtSGJ-jFpRqXOPXaxr8",
+        "id": "UExFcDFUYnByeHV4S09XOUctOUdlaHdEa1hFeVllT3EyUC4zOTVGMDIwNzkzODk2QTQ1",
+        "kind": "youtube#playlistItem",
         "snippet": {
             "channelId": "UCTzXZxtf2LfnbL16cxiwDrw",
             "channelTitle": "Szab\u00f3 Gyula",
-            "description": "Welcome to the \"Azure Sunset Lounge,\" a 1-hour tropical deep house and luxury chill mix designed to elevate your evening. Featuring sophisticated beats, smooth melodic elements, and refined synth textures, this track captures the elegant mood of a golden hour retreat. Perfect for unwinding with a cocktail, enjoying a classy evening at home, or simply letting the luxurious vibes transport you to a world of pure relaxation. \ud83c\udf78\u2728\n\nLuxury Vibes, Deep House, Lounge Music, Chillout, Sunset Vibes, Cocktail Lounge, Rooftop Lounge, Melodic Deep House, Relaxing Music, Urban Chill, Sophisticated Beats, Evening Bliss",
+            "description": "This video is unavailable.",
             "playlistId": "PLEp1TbprxuxKOW9G-9GehwDkXEyYeOq2P",
             "position": 22,
             "publishedAt": "2025-08-13T15:15:28Z",
@@ -2103,44 +2093,8 @@
                 "kind": "youtube#video",
                 "videoId": "Zim_UehBeeI"
             },
-            "thumbnails": {
-                "default": {
-                    "height": 90,
-                    "url": "https://i.ytimg.com/vi/Zim_UehBeeI/default.jpg",
-                    "width": 120
-                },
-                "high": {
-                    "height": 360,
-                    "url": "https://i.ytimg.com/vi/Zim_UehBeeI/hqdefault.jpg",
-                    "width": 480
-                },
-                "maxres": {
-                    "height": 720,
-                    "url": "https://i.ytimg.com/vi/Zim_UehBeeI/maxresdefault.jpg",
-                    "width": 1280
-                },
-                "medium": {
-                    "height": 180,
-                    "url": "https://i.ytimg.com/vi/Zim_UehBeeI/mqdefault.jpg",
-                    "width": 320
-                },
-                "standard": {
-                    "height": 480,
-                    "url": "https://i.ytimg.com/vi/Zim_UehBeeI/sddefault.jpg",
-                    "width": 640
-                }
-            },
-            "title": "Azure Sunset Lounge | Tropical Deep House & Luxury Chill (1-Hour Mix)",
-            "videoOwnerChannelId": "UCAWMweNCqRbtjNoY5gHLRvw",
-            "videoOwnerChannelTitle": "TRANCE REBORN"
-        },
-        "status": {
-            "embeddable": true,
-            "license": "youtube",
-            "madeForKids": false,
-            "privacyStatus": "public",
-            "publicStatsViewable": true,
-            "uploadStatus": "processed"
+            "thumbnails": {},
+            "title": "Deleted video"
         }
     },
     {
