@@ -5,11 +5,11 @@
             "contentRating": {},
             "definition": "hd",
             "dimension": "2d",
-            "duration": "PT50M57S",
-            "licensedContent": false,
+            "duration": "PT47M13S",
+            "licensedContent": true,
             "projection": "rectangular"
         },
-        "etag": "vby23NrwiSoQixnMVj1NjDR6csE",
+        "etag": "MSgspjUoZAUdOItiiSm93F6pV0s",
         "id": "J2BA1VBwaiM",
         "kind": "youtube#video",
         "playlistItemId": "UExTZlhFcWJWcUtybm1rcVMzT250OGZQdnd1Z01mdk1vZS45RTgxNDRBMzUwRjQ0MDhC",
@@ -388,11 +388,11 @@
             "contentRating": {},
             "definition": "hd",
             "dimension": "2d",
-            "duration": "PT1H6M41S",
-            "licensedContent": false,
+            "duration": "PT1H3M54S",
+            "licensedContent": true,
             "projection": "rectangular"
         },
-        "etag": "IkMET1Jx5mlTfacNilQwtyOBoFg",
+        "etag": "9gMjk71cXduj3hwOUci7jZYnVTo",
         "id": "jxpKbgHb37I",
         "kind": "youtube#video",
         "playlistItemId": "UExTZlhFcWJWcUtybm1rcVMzT250OGZQdnd1Z01mdk1vZS5EQUE1NTFDRjcwMDg0NEMz",
@@ -412,6 +412,11 @@
                     "height": 90,
                     "url": "https://i.ytimg.com/vi/jxpKbgHb37I/default.jpg",
                     "width": 120
+                },
+                "fhd": {
+                    "height": 1080,
+                    "url": "https://i.ytimg.com/vi/jxpKbgHb37I/fhddefault.jpg",
+                    "width": 1920
                 },
                 "high": {
                     "height": 360,
@@ -453,11 +458,11 @@
             "contentRating": {},
             "definition": "hd",
             "dimension": "2d",
-            "duration": "PT1H46M18S",
+            "duration": "PT1H42M17S",
             "licensedContent": false,
             "projection": "rectangular"
         },
-        "etag": "b2ykhwnY5ERRmn8rw6szXr_9eYU",
+        "etag": "VgazekLdoMduxe_Yr9fngh61-bc",
         "id": "5Wa_CwRK9I4",
         "kind": "youtube#video",
         "playlistItemId": "UExTZlhFcWJWcUtybm1rcVMzT250OGZQdnd1Z01mdk1vZS41Mzk2QTAxMTkzNDk4MDhF",
