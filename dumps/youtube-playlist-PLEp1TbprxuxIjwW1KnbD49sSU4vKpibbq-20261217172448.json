@@ -25813,7 +25813,7 @@
         "snippet": {
             "channelId": "UCTzXZxtf2LfnbL16cxiwDrw",
             "channelTitle": "Szab\u00f3 Gyula",
-            "description": "Bob Sinclar & Daddy's Groove - Burning is OUT NOW on Spinnin' Records! Like this track? Download on Beatport or add it to your favourite Spotify/Apple Music playlist by clicking HERE: https://spinninrecords.lnk.to/Burning!YT\n\nJoin our Spinnin' Records Top 100 Playlist \u25ba https://spinninrecords.lnk.to/top100!YT\n\nBob Sinclar and Daddy\u2019s Groove teamed up to make the dancefloor burn! Using one of the most popular vocals of all time to create this crowd-pleaser, this is destined to be a tune which you can\u2019t go without. Together they bring an enormous feel good vibe for those delicious summer nights. Let\u2019s start Burning!\n\nFollow Bob Sinclar:\nhttps://www.facebook.com/BobSinclar\nhttps://twitter.com/bobsinclar\nhttps://www.instagram.com/bobsinclar\n\nFollow Daddy's Groove: \nhttps://www.facebook.com/OfficialDaddysGroove\nhttps://twitter.com/daddysgroove\nhttps://www.instagram.com/wearedaddysgroove\n\nVideo by Thibault Debaveye\n---\n\nThe Spinnin\u2019 Records YouTube channel is the home for all music videos of the world\u2019s leading dance record label!\n\nWe feature the latest music videos by Spinnin\u2019 artists like Oliver Heldens, Sam Feldt, KSHMR, Ummet Ozcan, Blasterjaxx, Merk & Kremont, Timmy Trumpet, Tujamo, Alok, Curbi, Mike Williams, Lucas & Steve and many, many more! Expect daily uploads of official music videos, lyric videos and artwork videos across genres like dance, house, electro house, future house, deep house, big room and trap.\n\nMake sure to subscribe to Spinnin' Records: http://bit.do/spinnintv \n..and turn on notifications to stay updated with all new uploads!\ud83d\udd14\n\nFollow Spinnin\u2019 Records:\nhttps://open.spotify.com/user/spinninrecordsofficial\nhttps://soundcloud.com/spinninrecords\nhttps://facebook.com/SpinninRecords\nhttps://instagram.com/spinninrecords\nhttps://twitter.com/SpinninRecords\nhttps://spinninrecords.com\n\n#BobSinclar\n#DaddysGroove\n#SpinninRecords\n#Spinnin",
+            "description": "Bob Sinclar & Daddy's Groove - Burning is OUT NOW on Spinnin' Records! https://spinninrecords.lnk.to/Burning!YT\nCheck out our YouTube Top 50 Playlist: https://www.youtube.com/playlist?list=PLx_tr69QV8CA7-2-EBwiXSWARRKaVQB2T\nJoin our Spinnin' Records Top 100 Playlist \u25ba https://spinninrecords.lnk.to/top100!YT\n\nBob Sinclar and Daddy\u2019s Groove teamed up to make the dancefloor burn! Using one of the most popular vocals of all time to create this crowd-pleaser, this is destined to be a tune which you can\u2019t go without. Together they bring an enormous feel good vibe for those delicious summer nights. Let\u2019s start Burning!\n\nFollow Bob Sinclar:\nhttps://www.facebook.com/BobSinclar\nhttps://twitter.com/bobsinclar\nhttps://www.instagram.com/bobsinclar\n\nFollow Daddy's Groove: \nhttps://www.facebook.com/OfficialDaddysGroove\nhttps://twitter.com/daddysgroove\nhttps://www.instagram.com/wearedaddysgroove\n\nVideo by Thibault Debaveye\n---\n\nThe Spinnin\u2019 Records YouTube channel is the home for all music videos of the world\u2019s leading dance record label!\n\nWe feature the latest music videos by Spinnin\u2019 artists like Oliver Heldens, Sam Feldt, KSHMR, Ummet Ozcan, Blasterjaxx, Merk & Kremont, Timmy Trumpet, Tujamo, Alok, Curbi, Mike Williams, Lucas & Steve and many, many more! Expect daily uploads of official music videos, lyric videos and artwork videos across genres like dance, house, electro house, future house, deep house, big room and trap.\n\nMake sure to subscribe to Spinnin' Records: http://bit.do/spinnintv \n..and turn on notifications to stay updated with all new uploads!\ud83d\udd14\n\nFollow Spinnin\u2019 Records:\nhttps://open.spotify.com/user/spinninrecordsofficial\nhttps://soundcloud.com/spinninrecords\nhttps://facebook.com/SpinninRecords\nhttps://instagram.com/spinninrecords\nhttps://twitter.com/SpinninRecords\nhttps://spinninrecords.com\n\n#BobSinclar\n#DaddysGroove\n#SpinninRecords\n#Spinnin",
             "playlistId": "PLEp1TbprxuxIjwW1KnbD49sSU4vKpibbq",
             "position": 164,
             "publishedAt": "2022-11-06T14:02:27Z",
@@ -25827,10 +25827,20 @@
                     "url": "https://i.ytimg.com/vi/BvnuNMPGCqE/default.jpg",
                     "width": 120
                 },
+                "fhd": {
+                    "height": 1080,
+                    "url": "https://i.ytimg.com/vi/BvnuNMPGCqE/fhddefault.jpg",
+                    "width": 1920
+                },
                 "high": {
                     "height": 360,
                     "url": "https://i.ytimg.com/vi/BvnuNMPGCqE/hqdefault.jpg",
                     "width": 480
+                },
+                "maxres": {
+                    "height": 720,
+                    "url": "https://i.ytimg.com/vi/BvnuNMPGCqE/maxresdefault.jpg",
+                    "width": 1280
                 },
                 "medium": {
                     "height": 180,
