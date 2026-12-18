@@ -453,23 +453,13 @@
         }
     },
     {
-        "contentDetails": {
-            "caption": "false",
-            "contentRating": {},
-            "definition": "hd",
-            "dimension": "2d",
-            "duration": "PT1H42M17S",
-            "licensedContent": false,
-            "projection": "rectangular"
-        },
-        "etag": "VgazekLdoMduxe_Yr9fngh61-bc",
-        "id": "5Wa_CwRK9I4",
-        "kind": "youtube#video",
-        "playlistItemId": "UExTZlhFcWJWcUtybm1rcVMzT250OGZQdnd1Z01mdk1vZS41Mzk2QTAxMTkzNDk4MDhF",
+        "etag": "k6liibkX65pwXHzySKnUoPCBpdI",
+        "id": "UExTZlhFcWJWcUtybm1rcVMzT250OGZQdnd1Z01mdk1vZS41Mzk2QTAxMTkzNDk4MDhF",
+        "kind": "youtube#playlistItem",
         "snippet": {
             "channelId": "UCAq6A1Z6odmL1FbI3WhVY0w",
             "channelTitle": "Duffek Tam\u00e1s",
-            "description": "Art of Electronic Trip aka Art of Minimal Techno Trip\n\nImmerse yourself in the world of Minimal Techno, High Tech Minimal, Melodic Techno, and Progressive House.\n\n\ud835\udc12\ud835\udc29\ud835\udc28\ud835\udc2d\ud835\udc22\ud835\udc1f\ud835\udc32 \ud835\udc0f\ud835\udc25\ud835\udc1a\ud835\udc32\ud835\udc25\ud835\udc22\ud835\udc2c\ud835\udc2d \ud83d\udc49 https://linktr.ee/trippyspotifyplaylist\n\ud835\udc18\ud835\udc28\ud835\udc2e\ud835\udc2d\ud835\udc2e\ud835\udc1b\ud835\udc1e \ud835\udc0f\ud835\udc25\ud835\udc1a\ud835\udc32\ud835\udc25\ud835\udc22\ud835\udc2c\ud835\udc2d \ud83d\udc49 https://linktr.ee/playlistyoutube\n\nInspired by the sounds of Boris Brejcha, Argy, Omnia, Space Motion, Monolink, Tale of Us, Y do I, Trippy Code, Korolova, Miss Monique, ARTBAT, and the Afterlife style.\n\n\ud83c\udfa7 Perfect for working, studying, coding, driving, late-night sessions, or simply escaping into the music.\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\u25bd \ud835\uddd6\ud835\uddfc\ud835\uddfb\ud835\uddfb\ud835\uddf2\ud835\uddf0\ud835\ude01 \ud835\ude04\ud835\uddf6\ud835\ude01\ud835\uddf5 Art of Electronic Trip (\ud835\uddef\ud835\ude06 https://welovetechnomusic.com )\n\ud835\udc6d\ud835\udc90\ud835\udc8d\ud835\udc8d\ud835\udc90\ud835\udc98 \ud835\udc96\ud835\udc94   (Downloads, Playlist, Social Media, Merch, Support etc..): \nhttps://taplink.cc/artofminimaltechno\n\n\u25bd JOIN THE ART OF ELECTRONIC TRIP MOVEMENT\nSubscribe, turn up the volume, and become part of our growing underground community.\n\n\u2764\ufe0f SUPPORT ART OF ELECTRONIC TRIP ON PATREON\n\ud83d\udc49 https://www.patreon.com/darkmonkeymusic\n\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\ud83d\udd0a NEW DJ MIXES EVERY WEEK!\n\n\ud83c\udf9a\ufe0f SEND YOUR DEMO\n\ud83d\udc49 https://welovetechnomusic.com/#demo\n\n\ud83c\udf9a\ufe0f PROMOTION SERVICE\n\ud83d\udc49 https://welovetechnomusic.com/promotion\n\n\ud83d\udce9 CONTACT & BUSINESS INQUIRIES\n\ud83d\udc49 https://welovetechnomusic.com/#contact\n\n\u00a9 ART OF ELECTRONIC TRIP | we love techno music. All rights reserved.\n\n#ArtOfElectronicTrip #MinimalTechno #HighTechMinimal #MelodicTechno #ProgressiveHouse #Afterlife",
+            "description": "This video is private.",
             "playlistId": "PLSfXEqbVqKrnmkqS3Ont8fPvwugMfvMoe",
             "position": 3,
             "publishedAt": "2020-08-13T20:47:13Z",
@@ -477,44 +467,8 @@
                 "kind": "youtube#video",
                 "videoId": "5Wa_CwRK9I4"
             },
-            "thumbnails": {
-                "default": {
-                    "height": 90,
-                    "url": "https://i.ytimg.com/vi/5Wa_CwRK9I4/default.jpg",
-                    "width": 120
-                },
-                "high": {
-                    "height": 360,
-                    "url": "https://i.ytimg.com/vi/5Wa_CwRK9I4/hqdefault.jpg",
-                    "width": 480
-                },
-                "maxres": {
-                    "height": 720,
-                    "url": "https://i.ytimg.com/vi/5Wa_CwRK9I4/maxresdefault.jpg",
-                    "width": 1280
-                },
-                "medium": {
-                    "height": 180,
-                    "url": "https://i.ytimg.com/vi/5Wa_CwRK9I4/mqdefault.jpg",
-                    "width": 320
-                },
-                "standard": {
-                    "height": 480,
-                    "url": "https://i.ytimg.com/vi/5Wa_CwRK9I4/sddefault.jpg",
-                    "width": 640
-                }
-            },
-            "title": "Art of Minimal Techno Favourites - Classic Cartoon High Trip by RTTWLR",
-            "videoOwnerChannelId": "UCDf6reK_hHcz0d7KWBhmPhA",
-            "videoOwnerChannelTitle": "Art of Electronic Trip"
-        },
-        "status": {
-            "embeddable": true,
-            "license": "youtube",
-            "madeForKids": false,
-            "privacyStatus": "public",
-            "publicStatsViewable": true,
-            "uploadStatus": "processed"
+            "thumbnails": {},
+            "title": "Private video"
         }
     },
     {
