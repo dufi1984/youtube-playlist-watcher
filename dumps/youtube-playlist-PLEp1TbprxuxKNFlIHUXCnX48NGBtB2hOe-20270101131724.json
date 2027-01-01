@@ -32377,25 +32377,9 @@
             "dimension": "2d",
             "duration": "PT4M4S",
             "licensedContent": false,
-            "projection": "rectangular",
-            "regionRestriction": {
-                "blocked": [
-                    "BL",
-                    "FR",
-                    "GF",
-                    "GP",
-                    "MF",
-                    "MQ",
-                    "PF",
-                    "PM",
-                    "RE",
-                    "TF",
-                    "WF",
-                    "YT"
-                ]
-            }
+            "projection": "rectangular"
         },
-        "etag": "JY7VfXknXceP58_YtPpEPJHu0oY",
+        "etag": "3TELzwpRtwXv4VW7qMVqvq8Us0E",
         "id": "KeT5-lw381E",
         "kind": "youtube#video",
         "playlistItemId": "UExFcDFUYnByeHV4S05GbElIVVhDblg0OE5HQnRCMmhPZS4xM0YyM0RDNDE4REQ1NDA0",
